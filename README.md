@@ -105,29 +105,6 @@ Certifications showcased on the website include:
 | Font Awesome | Icons and visual elements |
 | GitHub Pages | Static website hosting |
 
-## 📁 Project Structure
-
-```text
-Portfolio/
-│
-├── index.html          # Main portfolio webpage
-├── style.css           # Styling, layouts, animations, and responsiveness
-├── script.js           # Interactive features and dynamic behaviour
-├── resume.pdf          # Downloadable resume
-│
-├── images/
-│   ├── tejaswini.png
-│   ├── profile.png
-│   ├── raspberrypi1.png
-│   ├── raspberrypi2.png
-│   ├── raspberrypi3.png
-│   ├── hackathon*.png
-│   ├── yoga*.png
-│   ├── anchoring*.png
-│   ├── python.png
-│   └── claude-api.png
-│
-└── README.md
 ```
 
 ## 💻 Run Locally
