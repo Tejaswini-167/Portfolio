@@ -9,7 +9,7 @@
   <a href="https://tejaswini-167.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-4F8CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio">
   </a>
-  <a href="resume.pdf">
+  <a href="Tejaswini_Resume.pdf">
     <img src="https://img.shields.io/badge/Resume-Download-7B61FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume">
   </a>
 </p>
